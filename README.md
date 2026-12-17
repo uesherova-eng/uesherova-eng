@@ -1,12 +1,8 @@
-### Umida Esherova
+### Hey, I'm Umida ✨
 
-*Learning, trying new things, and keeping what I work on along the way.*
+Welcome to my little corner of GitHub.  
+A mix of experiments, works in progress, and ideas that turned into something real.
 
-Keeping this page simple and honest rather than stuffing it with buzzwords.
+If you're passing by — feel free to say hi, share feedback, or reach out.
 
-<br>
-
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Umidaesh)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_umida789)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umida-esherova-496297309/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:uesherova@gmail.com)
+[Telegram](https://t.me/Umidaesh) · [Instagram](https://www.instagram.com/_umida789) · [LinkedIn](https://www.linkedin.com/in/umida-esherova-496297309/) · [uesherova@gmail.com](mailto:uesherova@gmail.com)
